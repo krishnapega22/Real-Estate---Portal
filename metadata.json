@@ -1,0 +1,6 @@
+{
+  "name": "Deccan Desk",
+  "description": "The Night Reply Fix for real estate brokers in Hyderabad. A WhatsApp bot that answers price and possession questions the moment a buyer asks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
