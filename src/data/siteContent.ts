@@ -4,7 +4,7 @@ export const SITE = {
   whoWeHelp: 'Real estate brokers',
   businessKindWord: 'brokerage',
   city: 'Hyderabad',
-  bookingUrl: 'https://cal.com/krishna-k-xsbxdr/auranreality-sales-agent',
+  bookingUrl: 'https://cal.com/krishna-k-xsbxdr/deccan-desk',
 } as const;
 
 export interface ChatMessage {

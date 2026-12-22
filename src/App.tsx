@@ -8,6 +8,7 @@ import {
   Moon,
 } from 'lucide-react';
 import { BrandLockup, BrandLogoMark } from './components/BrandMark';
+import { BookingEmbed } from './components/BookingEmbed';
 import { FaqAccordion } from './components/FaqAccordion';
 import { HeroPhoneChat } from './components/HeroPhoneChat';
 import { HowItWorks } from './components/HowItWorks';
@@ -341,10 +342,13 @@ export default function App() {
         </section>
 
         {/* 9. Free audit call */}
-        <section className="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#F2F5FA]">
+        <section
+          id="book-call"
+          className="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#F2F5FA] scroll-mt-16"
+        >
           <div className="max-w-5xl mx-auto">
             <FadeRise>
-              <div className="rounded-[24px] bg-[#0E1E3A] text-[#F2F5FA] p-7 sm:p-12 lg:p-14 shadow-lg">
+              <div className="rounded-[24px] bg-[#0E1E3A] text-[#F2F5FA] p-6 sm:p-10 lg:p-12 shadow-lg">
                 <div className="max-w-2xl mb-10">
                   <WordReveal
                     text="Get your AI growth plan in a free 1:1 call"
@@ -372,7 +376,7 @@ export default function App() {
                   ))}
                 </div>
 
-                <ActionButton label="Book a free audit call" size="lg" fullWidthOnMobile />
+                <BookingEmbed />
               </div>
             </FadeRise>
           </div>

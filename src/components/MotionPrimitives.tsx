@@ -100,6 +100,7 @@ interface ActionButtonProps {
   size?: 'sm' | 'md' | 'lg';
   className?: string;
   fullWidthOnMobile?: boolean;
+  external?: boolean;
 }
 
 export const ActionButton: React.FC<ActionButtonProps> = ({
@@ -107,6 +108,7 @@ export const ActionButton: React.FC<ActionButtonProps> = ({
   size = 'md',
   className = '',
   fullWidthOnMobile = false,
+  external = false,
 }) => {
   const prefersReduced = useReducedMotion();
 
@@ -119,9 +121,9 @@ export const ActionButton: React.FC<ActionButtonProps> = ({
 
   return (
     <motion.a
-      href={SITE.bookingUrl}
-      target="_blank"
-      rel="noopener noreferrer"
+      href={external ? SITE.bookingUrl : '#book-call'}
+      target={external ? '_blank' : undefined}
+      rel={external ? 'noopener noreferrer' : undefined}
       whileHover={prefersReduced ? undefined : { y: -2 }}
       whileTap={prefersReduced ? undefined : { scale: 0.98 }}
       transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
