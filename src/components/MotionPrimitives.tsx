@@ -108,7 +108,7 @@ export const ActionButton: React.FC<ActionButtonProps> = ({
   size = 'md',
   className = '',
   fullWidthOnMobile = false,
-  external = false,
+  external = true,
 }) => {
   const prefersReduced = useReducedMotion();
 
